@@ -143,9 +143,9 @@ Exemplo do botão **swap**:
 
 Desenvolvido por **Felipe Honorato**  
 💼 GitHub: https://github.com/devhonorato  
+☕ [Apoie este projeto](https://www.buymeacoffee.com/devhonorato): *cada café ajuda a continuar criando soluções open-source!*
 
-☕ Apoie este projeto: *cada café ajuda a continuar criando soluções open-source!*
-[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/devhonorato)
+
 ---
 
 ## 📄 Licença
