@@ -141,8 +141,8 @@ Exemplo do botão **swap**:
 
 ## 🧑‍💻 Autor
 
-Desenvolvido por **Felipe Honorato**  
-💼 GitHub: https://github.com/devhonorato  
+💼 Desenvolvido por [**Devhonorato**](https://github.com/devhonorato)
+
 ☕ [Apoie este projeto](https://www.buymeacoffee.com/devhonorato): *cada café ajuda a continuar criando soluções open-source!*
 
 
