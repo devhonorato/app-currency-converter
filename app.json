@@ -1,29 +1,43 @@
 {
   "expo": {
-    "name": "app-currency-converter",
-    "slug": "app-currency-converter",
+    "name": "Currency Converter",
+    "slug": "Currency Converter",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
     "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#0f172a"
     },
-    "ios": {
-      "supportsTablet": true
-    },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#0f172a"
       },
+      "statusBar": {
+        "backgroundColor": "#0f172a",
+        "barStyle": "light-content",
+        "translucent": false
+      },
+      "softwareKeyboardLayoutMode": "pan",
       "edgeToEdgeEnabled": true
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.devhonorato.appcurrencyconverter",
+      "infoPlist": {
+        "UIStatusBarStyle": "UIStatusBarStyleLightContent",
+        "UIViewControllerBasedStatusBarAppearance": false
+      }
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
     }
   }
 }
